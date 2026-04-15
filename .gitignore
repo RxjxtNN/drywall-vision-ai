@@ -1,0 +1,39 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS Metadata
+.DS_Store
+Thumbs.db
+
+# Virtual Environments
+venv/
+env/
+.env
+.venv
+build/
+dist/
+
+# Dataset and Models (Crucial for GitHub)
+dataset/
+models/
+*.pth
+*.bin
+*.model
+*.h5
+*.weights
+*.onnx
+
+# Results & Reports
+results/**/checkpoints/
+results/**/predictions/
+results/**/mask_debug.png
+mask_debug.png
+
+#results/
+
+# IDE settings
+.vscode/
+.idea/
+.ipynb_checkpoints/
